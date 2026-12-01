@@ -9,8 +9,8 @@
 
 | # | Capítulo | Archivo | Estado |
 | :-: | :--- | :--- | :---: |
-| 01 | Primeros Pasos, Acceso y Asistente de Instalación | `01-primeros-pasos-y-acceso.md` | Pendiente (Etapa 1) |
-| 02 | Dashboard, Buscador Global, Topología (`AssetLinks`) y Alertas | `02-dashboard-y-alertas.md` | Pendiente (Etapa 1) |
+| 01 | Primeros Pasos, Acceso y Asistente de Instalación | [01-primeros-pasos-y-acceso.md](01-primeros-pasos-y-acceso.md) | Completo (Etapa 1) |
+| 02 | Dashboard, Buscador Global, Topología (`AssetLinks`) y Alertas | [02-dashboard-y-alertas.md](02-dashboard-y-alertas.md) | Completo (Etapa 1) |
 | 03 | WiFi, Antenas y Cisco Meraki | `03-wifi-y-cisco-meraki.md` | Pendiente (Etapa 2) |
 | 04 | FTTH, OLTs y Auditoría de Discrepancias | `04-ftth-y-auditoria-discrepancias.md` | Pendiente (Etapa 3) |
 | 05 | Switches, Interfaces y Topología de Red | `05-switches-y-topologia.md` | Pendiente (Etapa 4) |
@@ -19,7 +19,7 @@
 | 08 | UPS y Monitoreo de Energía | `08-ups-y-energia.md` | Pendiente (Etapa 6) |
 | 09 | Cámaras IP y Dispositivos Conectados | `09-camaras-y-perifericos.md` | Pendiente (Etapa 6) |
 | 10 | Planta Externa, Unifilar y Mapas GIS | `10-planta-externa-y-mapas.md` | Pendiente (Etapa 6) |
-| 11 | Administración, Roles, Licencias y API Pública | `11-administracion-y-api.md` | Pendiente (Etapa 1) |
+| 11 | Administración, Roles, Licencias y API Pública | [11-administracion-y-api.md](11-administracion-y-api.md) | Completo (Etapa 1) |
 
 ---
 

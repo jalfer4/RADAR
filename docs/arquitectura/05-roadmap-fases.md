@@ -8,13 +8,13 @@ Desde la **Etapa 1** quedan definidos los contratos `Site`, `Asset` y `AssetLink
 
 ## Etapa 1 — Diseño UX/UI + RADAR Core (Cimientos y Relaciones)
 - [x] Estructura del repositorio, `.agents/AGENTS.md` y documentación arquitectónica base (Node.js + TypeScript Full-Stack).
-- [ ] Sistema de Diseño UX/UI (Modo Oscuro/Claro, Marca Blanca dinámica, Responsive Mobile-First, componentes `shadcn/ui`, DataTable virtualizada).
-- [ ] Monorepo/Workspace TypeScript (`backend/` Fastify + Drizzle ORM + PostgreSQL/PGlite + Socket.IO, `frontend/` React 19 + Vite), `docker-compose.yml` y script único `publicar.ps1` (`C:\publicar\RADAR\`).
-- [ ] **RADAR Core & Seguridad:** Multi-Tenancy, Setup Wizard 1-click, Branding, Licencias/Feature Flags, Login JWT + Refresh Cookie `HttpOnly`, RBAC granular, cifrado `AES-256-GCM` y `AuditLogs` inmutables.
-- [ ] **Núcleo de Inventario y Relaciones:** Entidades `Site` (Nodos), `Asset` (ADN común) y `AssetLinks` (`ConnectedTo`, `PoweredBy`, `UplinkVia`, `HostedOn`) + motor de correlación de Causa Raíz (RCA).
-- [ ] **Shell UI Operativa:** Dashboard ejecutivo, Menú dinámico por licencia y rol, Campanita Socket.IO en vivo, Buscador Global (`Ctrl+K`) y **Centro de Ayuda integrado** (`/ayuda`).
-- [ ] Tests de arquitectura modular, seguridad multi-tenant y motor RCA (Vitest).
-- [ ] Documentación técnica y Manual de Usuario de Etapa 1.
+- [x] Sistema de Diseño UX/UI (Modo Oscuro/Claro, Marca Blanca dinámica, Responsive Mobile-First, componentes reutilizables).
+- [x] Monorepo/Workspace TypeScript (`backend/` Fastify + Drizzle ORM + PostgreSQL/PGlite + Socket.IO, `frontend/` React 19 + Vite), `docker-compose.yml`, `iniciar-radar.bat`, `compilar-y-publicar.bat` y `publicar.ps1` (`C:\publicar\RADAR\`).
+- [x] **RADAR Core & Seguridad:** Multi-Tenancy, Setup Wizard 1-click, Branding, Licencias/Feature Flags, Login JWT + Refresh Cookie `HttpOnly` con detección de reuso, RBAC granular, cifrado `AES-256-GCM` y `AuditLogs` inmutables.
+- [x] **Núcleo de Inventario y Relaciones:** Entidades `Site` (Nodos), `Asset` (ADN común) y `AssetLinks` (`ConnectedTo`, `PoweredBy`, `UplinkVia`, `HostedOn`) + motor de correlación de Causa Raíz (RCA).
+- [x] **Shell UI Operativa:** Dashboard ejecutivo, Menú dinámico por licencia y rol, Campanita Socket.IO en vivo, Buscador Global (`Ctrl+K`) y **Centro de Ayuda integrado** (`/ayuda`).
+- [x] Tests de arquitectura modular, seguridad multi-tenant, cifrado, motor RCA e integración E2E (Vitest).
+- [x] Documentación técnica (`docs/tecnico/core.md`) y Manuales de Usuario de Etapa 1.
 
 ## Etapa 2 — Módulo WiFi (Antenas / Aruba / Cisco Meraki)
 - [ ] Driver nativo **Cisco Meraki Dashboard API** (Organizaciones, Redes, APs, Clientes, Salud y Alertas).

@@ -1,0 +1,23 @@
+{
+  "name": "radar-platform",
+  "version": "0.2.0-alpha",
+  "private": true,
+  "description": "RADAR — Real-time Asset Discovery, Alerting & Response",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "build": "npm --workspace=frontend run build && npm --workspace=backend run build",
+    "build:backend": "npm --workspace=backend run build",
+    "build:frontend": "npm --workspace=frontend run build",
+    "start": "npm --workspace=backend run start",
+    "test": "npm --workspace=backend run test",
+    "typecheck": "npm --workspace=backend run typecheck && npm --workspace=frontend run typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
